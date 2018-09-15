@@ -28,3 +28,7 @@ php task run
 2. Onedrive策略是否支持离线下载？
 
     支持。
+
+3. 绑定账号时报错`The reply uri specified in the request isn't using a secure scheme.`
+
+    站点必须启用HTTPS，并在基本设置-站点URL中更改为正确的HTTPS链接，保存后重新点击添加上传策略页面中的链接创建应用并绑定账号
