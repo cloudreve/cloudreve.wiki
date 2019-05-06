@@ -13,7 +13,7 @@ tar -zxvf taskqueue_X.X_linux_amd64.tar.gz
 ```
 chmod +x ./taskqueue
 ```
-5. 编辑`config.yaml`文件，具体说明如下：
+5. 编辑`conf.yaml`文件，具体说明如下：
 ```yaml
 #第2步中生成的Token
 token: SOME_THING_HARD_TO_GUESS
@@ -22,7 +22,7 @@ api: http://127.0.0.1/Queue
 #启动的进程数量
 taskNum: 4
 #轮询间隔
-Duration: 1
+Duration: 20
 ```
 6. 启动任务队列
 ```
